@@ -63,3 +63,7 @@ server {
 ```
 $ sudo ln -s /etc/nginx/sites-available/planets_production /etc/nginx/sites-enabled/
 ```
+ネームサーバーの設定
+```
+http://tweeeety.hateblo.jp/entry/20140222/1393059332
+```
